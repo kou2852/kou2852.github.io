@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --background: #fff9f1;
+  --surface: #ffffff;
+  --text: #43291c;
+  --muted: #76665e;
+  --primary: #258f87;
+  --primary-dark: #166d67;
+  --accent: #f5ad24;
+  --border: #eadac8;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--text); background: var(--background); line-height: 1.75; }
+a { color: var(--primary-dark); }
+.site-header { border-bottom: 1px solid var(--border); background: rgba(255, 255, 255, .88); }
+.site-header-inner, main, .site-footer { width: min(880px, calc(100% - 36px)); margin: 0 auto; }
+.site-header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 20px; }
+.brand { color: var(--text); text-decoration: none; font-size: 1.1rem; font-weight: 800; letter-spacing: .04em; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: .9rem; }
+nav a { text-decoration: none; }
+main { padding: 52px 0 72px; }
+.hero { padding: 42px; border: 1px solid var(--border); border-radius: 28px; background: linear-gradient(145deg, #fff, #fff4df); box-shadow: 0 14px 40px rgba(89, 55, 32, .08); }
+.eyebrow { color: var(--primary-dark); font-weight: 800; }
+h1 { margin: 8px 0 16px; font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.18; letter-spacing: .02em; }
+h2 { margin: 42px 0 12px; font-size: 1.35rem; line-height: 1.45; }
+h3 { margin: 28px 0 8px; font-size: 1.05rem; }
+p, ul { margin: 10px 0; }
+.lead { max-width: 680px; font-size: 1.08rem; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; }
+.card { display: block; padding: 20px; border: 1px solid var(--border); border-radius: 18px; color: var(--text); background: var(--surface); text-decoration: none; }
+.card strong { display: block; margin-bottom: 6px; }
+.document { padding: 32px 40px 44px; border: 1px solid var(--border); border-radius: 22px; background: var(--surface); }
+.updated { color: var(--muted); font-size: .92rem; }
+.note { margin-top: 28px; padding: 16px 18px; border-left: 4px solid var(--accent); border-radius: 8px; background: #fff7e7; }
+.contact { padding: 22px; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+.site-footer { padding: 28px 0 46px; border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem; }
+@media (max-width: 680px) {
+  .site-header-inner { align-items: flex-start; flex-direction: column; padding: 16px 0; }
+  .cards { grid-template-columns: 1fr; }
+  .hero, .document { padding: 26px 22px; }
+  main { padding-top: 28px; }
+}
